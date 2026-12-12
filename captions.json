@@ -1,0 +1,3524 @@
+{
+  "audio": "audio/voiceover.mp3",
+  "duration": 74.2095,
+  "fps": 30,
+  "totalFrames": 2226,
+  "language": "en",
+  "wordCount": 275,
+  "phraseCount": 82,
+  "phrases": [
+    {
+      "start": 0.0,
+      "end": 1.06,
+      "text": "Brain science shows that",
+      "words": [
+        {
+          "word": "Brain",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "science",
+          "start": 0.3,
+          "end": 0.54
+        },
+        {
+          "word": "shows",
+          "start": 0.54,
+          "end": 0.84
+        },
+        {
+          "word": "that",
+          "start": 0.84,
+          "end": 1.06
+        }
+      ],
+      "displayEnd": 1.04
+    },
+    {
+      "start": 1.06,
+      "end": 2.14,
+      "text": "writing by hand switches",
+      "words": [
+        {
+          "word": "writing",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "word": "by",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "word": "hand",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "word": "switches",
+          "start": 1.8,
+          "end": 2.14
+        }
+      ],
+      "displayEnd": 2.12
+    },
+    {
+      "start": 2.14,
+      "end": 3.26,
+      "text": "on big areas of",
+      "words": [
+        {
+          "word": "on",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "word": "big",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "word": "areas",
+          "start": 2.7,
+          "end": 3.1
+        },
+        {
+          "word": "of",
+          "start": 3.1,
+          "end": 3.26
+        }
+      ],
+      "displayEnd": 3.24
+    },
+    {
+      "start": 3.26,
+      "end": 4.02,
+      "text": "your brain that go",
+      "words": [
+        {
+          "word": "your",
+          "start": 3.26,
+          "end": 3.38
+        },
+        {
+          "word": "brain",
+          "start": 3.38,
+          "end": 3.66
+        },
+        {
+          "word": "that",
+          "start": 3.66,
+          "end": 3.86
+        },
+        {
+          "word": "go",
+          "start": 3.86,
+          "end": 4.02
+        }
+      ],
+      "displayEnd": 4.0
+    },
+    {
+      "start": 4.02,
+      "end": 4.96,
+      "text": "almost quiet when",
+      "words": [
+        {
+          "word": "almost",
+          "start": 4.02,
+          "end": 4.36
+        },
+        {
+          "word": "quiet",
+          "start": 4.36,
+          "end": 4.72
+        },
+        {
+          "word": "when",
+          "start": 4.72,
+          "end": 4.96
+        }
+      ],
+      "displayEnd": 4.94
+    },
+    {
+      "start": 4.96,
+      "end": 5.28,
+      "text": "you type.",
+      "words": [
+        {
+          "word": "you",
+          "start": 4.96,
+          "end": 5.08
+        },
+        {
+          "word": "type.",
+          "start": 5.08,
+          "end": 5.28
+        }
+      ],
+      "displayEnd": 5.5
+    },
+    {
+      "start": 5.74,
+      "end": 6.26,
+      "text": "For your brain,",
+      "words": [
+        {
+          "word": "For",
+          "start": 5.74,
+          "end": 5.8
+        },
+        {
+          "word": "your",
+          "start": 5.8,
+          "end": 5.94
+        },
+        {
+          "word": "brain,",
+          "start": 5.94,
+          "end": 6.26
+        }
+      ],
+      "displayEnd": 6.48
+    },
+    {
+      "start": 6.5,
+      "end": 7.38,
+      "text": "handwriting isn't just",
+      "words": [
+        {
+          "word": "handwriting",
+          "start": 6.5,
+          "end": 6.78
+        },
+        {
+          "word": "isn't",
+          "start": 6.78,
+          "end": 7.14
+        },
+        {
+          "word": "just",
+          "start": 7.14,
+          "end": 7.38
+        }
+      ],
+      "displayEnd": 7.36
+    },
+    {
+      "start": 7.38,
+      "end": 8.12,
+      "text": "slow typing.",
+      "words": [
+        {
+          "word": "slow",
+          "start": 7.38,
+          "end": 7.76
+        },
+        {
+          "word": "typing.",
+          "start": 7.76,
+          "end": 8.12
+        }
+      ],
+      "displayEnd": 8.34
+    },
+    {
+      "start": 8.42,
+      "end": 9.02,
+      "text": "It's a totally",
+      "words": [
+        {
+          "word": "It's",
+          "start": 8.42,
+          "end": 8.58
+        },
+        {
+          "word": "a",
+          "start": 8.58,
+          "end": 8.7
+        },
+        {
+          "word": "totally",
+          "start": 8.7,
+          "end": 9.02
+        }
+      ],
+      "displayEnd": 9.0
+    },
+    {
+      "start": 9.02,
+      "end": 9.84,
+      "text": "different event.",
+      "words": [
+        {
+          "word": "different",
+          "start": 9.02,
+          "end": 9.44
+        },
+        {
+          "word": "event.",
+          "start": 9.44,
+          "end": 9.84
+        }
+      ],
+      "displayEnd": 10.06
+    },
+    {
+      "start": 10.14,
+      "end": 10.98,
+      "text": "Each letter you draw",
+      "words": [
+        {
+          "word": "Each",
+          "start": 10.14,
+          "end": 10.3
+        },
+        {
+          "word": "letter",
+          "start": 10.3,
+          "end": 10.52
+        },
+        {
+          "word": "you",
+          "start": 10.52,
+          "end": 10.74
+        },
+        {
+          "word": "draw",
+          "start": 10.74,
+          "end": 10.98
+        }
+      ],
+      "displayEnd": 10.96
+    },
+    {
+      "start": 10.98,
+      "end": 11.62,
+      "text": "is its own",
+      "words": [
+        {
+          "word": "is",
+          "start": 10.98,
+          "end": 11.24
+        },
+        {
+          "word": "its",
+          "start": 11.24,
+          "end": 11.38
+        },
+        {
+          "word": "own",
+          "start": 11.38,
+          "end": 11.62
+        }
+      ],
+      "displayEnd": 11.6
+    },
+    {
+      "start": 11.62,
+      "end": 12.58,
+      "text": "exact movement,",
+      "words": [
+        {
+          "word": "exact",
+          "start": 11.62,
+          "end": 12.12
+        },
+        {
+          "word": "movement,",
+          "start": 12.12,
+          "end": 12.58
+        }
+      ],
+      "displayEnd": 12.8
+    },
+    {
+      "start": 12.82,
+      "end": 13.52,
+      "text": "and your brain has",
+      "words": [
+        {
+          "word": "and",
+          "start": 12.82,
+          "end": 12.92
+        },
+        {
+          "word": "your",
+          "start": 12.92,
+          "end": 13.06
+        },
+        {
+          "word": "brain",
+          "start": 13.06,
+          "end": 13.32
+        },
+        {
+          "word": "has",
+          "start": 13.32,
+          "end": 13.52
+        }
+      ],
+      "displayEnd": 13.5
+    },
+    {
+      "start": 13.52,
+      "end": 14.16,
+      "text": "to see it,",
+      "words": [
+        {
+          "word": "to",
+          "start": 13.52,
+          "end": 13.7
+        },
+        {
+          "word": "see",
+          "start": 13.7,
+          "end": 13.96
+        },
+        {
+          "word": "it,",
+          "start": 13.96,
+          "end": 14.16
+        }
+      ],
+      "displayEnd": 14.26
+    },
+    {
+      "start": 14.28,
+      "end": 14.74,
+      "text": "feel it,",
+      "words": [
+        {
+          "word": "feel",
+          "start": 14.28,
+          "end": 14.48
+        },
+        {
+          "word": "it,",
+          "start": 14.48,
+          "end": 14.74
+        }
+      ],
+      "displayEnd": 14.82
+    },
+    {
+      "start": 14.84,
+      "end": 15.86,
+      "text": "and guide it all",
+      "words": [
+        {
+          "word": "and",
+          "start": 14.84,
+          "end": 15.06
+        },
+        {
+          "word": "guide",
+          "start": 15.06,
+          "end": 15.34
+        },
+        {
+          "word": "it",
+          "start": 15.34,
+          "end": 15.64
+        },
+        {
+          "word": "all",
+          "start": 15.64,
+          "end": 15.86
+        }
+      ],
+      "displayEnd": 15.84
+    },
+    {
+      "start": 15.86,
+      "end": 16.7,
+      "text": "at the same time.",
+      "words": [
+        {
+          "word": "at",
+          "start": 15.86,
+          "end": 15.98
+        },
+        {
+          "word": "the",
+          "start": 15.98,
+          "end": 16.1
+        },
+        {
+          "word": "same",
+          "start": 16.1,
+          "end": 16.28
+        },
+        {
+          "word": "time.",
+          "start": 16.28,
+          "end": 16.7
+        }
+      ],
+      "displayEnd": 16.92
+    },
+    {
+      "start": 17.16,
+      "end": 17.64,
+      "text": "Studies show that when",
+      "words": [
+        {
+          "word": "Studies",
+          "start": 17.16,
+          "end": 17.16
+        },
+        {
+          "word": "show",
+          "start": 17.16,
+          "end": 17.4
+        },
+        {
+          "word": "that",
+          "start": 17.4,
+          "end": 17.52
+        },
+        {
+          "word": "when",
+          "start": 17.52,
+          "end": 17.64
+        }
+      ],
+      "displayEnd": 17.62
+    },
+    {
+      "start": 17.64,
+      "end": 18.5,
+      "text": "you write by hand,",
+      "words": [
+        {
+          "word": "you",
+          "start": 17.64,
+          "end": 17.78
+        },
+        {
+          "word": "write",
+          "start": 17.78,
+          "end": 17.92
+        },
+        {
+          "word": "by",
+          "start": 17.92,
+          "end": 18.1
+        },
+        {
+          "word": "hand,",
+          "start": 18.1,
+          "end": 18.5
+        }
+      ],
+      "displayEnd": 18.66
+    },
+    {
+      "start": 18.68,
+      "end": 19.7,
+      "text": "the areas for movement,",
+      "words": [
+        {
+          "word": "the",
+          "start": 18.68,
+          "end": 18.76
+        },
+        {
+          "word": "areas",
+          "start": 18.76,
+          "end": 19.08
+        },
+        {
+          "word": "for",
+          "start": 19.08,
+          "end": 19.32
+        },
+        {
+          "word": "movement,",
+          "start": 19.32,
+          "end": 19.7
+        }
+      ],
+      "displayEnd": 19.92
+    },
+    {
+      "start": 19.96,
+      "end": 21.28,
+      "text": "sight, and touch link",
+      "words": [
+        {
+          "word": "sight,",
+          "start": 19.96,
+          "end": 20.2
+        },
+        {
+          "word": "and",
+          "start": 20.5,
+          "end": 20.6
+        },
+        {
+          "word": "touch",
+          "start": 20.6,
+          "end": 20.9
+        },
+        {
+          "word": "link",
+          "start": 20.9,
+          "end": 21.28
+        }
+      ],
+      "displayEnd": 21.26
+    },
+    {
+      "start": 21.28,
+      "end": 22.48,
+      "text": "up into one big",
+      "words": [
+        {
+          "word": "up",
+          "start": 21.28,
+          "end": 21.48
+        },
+        {
+          "word": "into",
+          "start": 21.48,
+          "end": 21.74
+        },
+        {
+          "word": "one",
+          "start": 21.74,
+          "end": 22.1
+        },
+        {
+          "word": "big",
+          "start": 22.1,
+          "end": 22.48
+        }
+      ],
+      "displayEnd": 22.46
+    },
+    {
+      "start": 22.48,
+      "end": 23.5,
+      "text": "connected network,",
+      "words": [
+        {
+          "word": "connected",
+          "start": 22.48,
+          "end": 23.04
+        },
+        {
+          "word": "network,",
+          "start": 23.04,
+          "end": 23.5
+        }
+      ],
+      "displayEnd": 23.66
+    },
+    {
+      "start": 23.68,
+      "end": 24.58,
+      "text": "and they pulse together",
+      "words": [
+        {
+          "word": "and",
+          "start": 23.68,
+          "end": 23.86
+        },
+        {
+          "word": "they",
+          "start": 23.86,
+          "end": 23.98
+        },
+        {
+          "word": "pulse",
+          "start": 23.98,
+          "end": 24.24
+        },
+        {
+          "word": "together",
+          "start": 24.24,
+          "end": 24.58
+        }
+      ],
+      "displayEnd": 24.56
+    },
+    {
+      "start": 24.58,
+      "end": 25.7,
+      "text": "in the slow rhythms",
+      "words": [
+        {
+          "word": "in",
+          "start": 24.58,
+          "end": 24.84
+        },
+        {
+          "word": "the",
+          "start": 24.84,
+          "end": 24.96
+        },
+        {
+          "word": "slow",
+          "start": 24.96,
+          "end": 25.34
+        },
+        {
+          "word": "rhythms",
+          "start": 25.34,
+          "end": 25.7
+        }
+      ],
+      "displayEnd": 25.68
+    },
+    {
+      "start": 25.7,
+      "end": 26.74,
+      "text": "your brain uses to",
+      "words": [
+        {
+          "word": "your",
+          "start": 25.7,
+          "end": 25.92
+        },
+        {
+          "word": "brain",
+          "start": 25.92,
+          "end": 26.14
+        },
+        {
+          "word": "uses",
+          "start": 26.14,
+          "end": 26.42
+        },
+        {
+          "word": "to",
+          "start": 26.42,
+          "end": 26.74
+        }
+      ],
+      "displayEnd": 26.72
+    },
+    {
+      "start": 26.74,
+      "end": 27.7,
+      "text": "soak up new information",
+      "words": [
+        {
+          "word": "soak",
+          "start": 26.74,
+          "end": 27.0
+        },
+        {
+          "word": "up",
+          "start": 27.0,
+          "end": 27.16
+        },
+        {
+          "word": "new",
+          "start": 27.16,
+          "end": 27.34
+        },
+        {
+          "word": "information",
+          "start": 27.34,
+          "end": 27.7
+        }
+      ],
+      "displayEnd": 27.68
+    },
+    {
+      "start": 27.7,
+      "end": 28.98,
+      "text": "and form memories.",
+      "words": [
+        {
+          "word": "and",
+          "start": 27.7,
+          "end": 28.22
+        },
+        {
+          "word": "form",
+          "start": 28.22,
+          "end": 28.58
+        },
+        {
+          "word": "memories.",
+          "start": 28.58,
+          "end": 28.98
+        }
+      ],
+      "displayEnd": 29.2
+    },
+    {
+      "start": 29.54,
+      "end": 30.06,
+      "text": "On a keyboard,",
+      "words": [
+        {
+          "word": "On",
+          "start": 29.54,
+          "end": 29.58
+        },
+        {
+          "word": "a",
+          "start": 29.58,
+          "end": 29.7
+        },
+        {
+          "word": "keyboard,",
+          "start": 29.7,
+          "end": 30.06
+        }
+      ],
+      "displayEnd": 30.28
+    },
+    {
+      "start": 30.38,
+      "end": 31.12,
+      "text": "each letter is the",
+      "words": [
+        {
+          "word": "each",
+          "start": 30.38,
+          "end": 30.48
+        },
+        {
+          "word": "letter",
+          "start": 30.48,
+          "end": 30.74
+        },
+        {
+          "word": "is",
+          "start": 30.74,
+          "end": 30.94
+        },
+        {
+          "word": "the",
+          "start": 30.94,
+          "end": 31.12
+        }
+      ],
+      "displayEnd": 31.1
+    },
+    {
+      "start": 31.12,
+      "end": 32.18,
+      "text": "same easy tap.",
+      "words": [
+        {
+          "word": "same",
+          "start": 31.12,
+          "end": 31.46
+        },
+        {
+          "word": "easy",
+          "start": 31.46,
+          "end": 31.86
+        },
+        {
+          "word": "tap.",
+          "start": 31.86,
+          "end": 32.18
+        }
+      ],
+      "displayEnd": 32.4
+    },
+    {
+      "start": 32.5,
+      "end": 33.62,
+      "text": "That's exactly why typing",
+      "words": [
+        {
+          "word": "That's",
+          "start": 32.5,
+          "end": 32.68
+        },
+        {
+          "word": "exactly",
+          "start": 32.68,
+          "end": 33.02
+        },
+        {
+          "word": "why",
+          "start": 33.02,
+          "end": 33.36
+        },
+        {
+          "word": "typing",
+          "start": 33.36,
+          "end": 33.62
+        }
+      ],
+      "displayEnd": 33.6
+    },
+    {
+      "start": 33.62,
+      "end": 34.2,
+      "text": "is so quick,",
+      "words": [
+        {
+          "word": "is",
+          "start": 33.62,
+          "end": 33.8
+        },
+        {
+          "word": "so",
+          "start": 33.8,
+          "end": 33.94
+        },
+        {
+          "word": "quick,",
+          "start": 33.94,
+          "end": 34.2
+        }
+      ],
+      "displayEnd": 34.42
+    },
+    {
+      "start": 34.44,
+      "end": 34.96,
+      "text": "but with less",
+      "words": [
+        {
+          "word": "but",
+          "start": 34.44,
+          "end": 34.58
+        },
+        {
+          "word": "with",
+          "start": 34.58,
+          "end": 34.76
+        },
+        {
+          "word": "less",
+          "start": 34.76,
+          "end": 34.96
+        }
+      ],
+      "displayEnd": 34.94
+    },
+    {
+      "start": 34.96,
+      "end": 35.48,
+      "text": "to see,",
+      "words": [
+        {
+          "word": "to",
+          "start": 34.96,
+          "end": 35.18
+        },
+        {
+          "word": "see,",
+          "start": 35.18,
+          "end": 35.48
+        }
+      ],
+      "displayEnd": 35.68
+    },
+    {
+      "start": 35.7,
+      "end": 36.56,
+      "text": "feel, and guide,",
+      "words": [
+        {
+          "word": "feel,",
+          "start": 35.7,
+          "end": 35.92
+        },
+        {
+          "word": "and",
+          "start": 36.1,
+          "end": 36.24
+        },
+        {
+          "word": "guide,",
+          "start": 36.24,
+          "end": 36.56
+        }
+      ],
+      "displayEnd": 36.78
+    },
+    {
+      "start": 36.84,
+      "end": 37.6,
+      "text": "that network stays",
+      "words": [
+        {
+          "word": "that",
+          "start": 36.84,
+          "end": 36.96
+        },
+        {
+          "word": "network",
+          "start": 36.96,
+          "end": 37.3
+        },
+        {
+          "word": "stays",
+          "start": 37.3,
+          "end": 37.6
+        }
+      ],
+      "displayEnd": 37.58
+    },
+    {
+      "start": 37.6,
+      "end": 38.4,
+      "text": "much quieter.",
+      "words": [
+        {
+          "word": "much",
+          "start": 37.6,
+          "end": 37.96
+        },
+        {
+          "word": "quieter.",
+          "start": 37.96,
+          "end": 38.4
+        }
+      ],
+      "displayEnd": 38.62
+    },
+    {
+      "start": 38.84,
+      "end": 39.86,
+      "text": "That's why handwriting matters",
+      "words": [
+        {
+          "word": "That's",
+          "start": 38.84,
+          "end": 39.04
+        },
+        {
+          "word": "why",
+          "start": 39.04,
+          "end": 39.18
+        },
+        {
+          "word": "handwriting",
+          "start": 39.18,
+          "end": 39.5
+        },
+        {
+          "word": "matters",
+          "start": 39.5,
+          "end": 39.86
+        }
+      ],
+      "displayEnd": 39.84
+    },
+    {
+      "start": 39.86,
+      "end": 40.44,
+      "text": "when you learn.",
+      "words": [
+        {
+          "word": "when",
+          "start": 39.86,
+          "end": 40.1
+        },
+        {
+          "word": "you",
+          "start": 40.1,
+          "end": 40.24
+        },
+        {
+          "word": "learn.",
+          "start": 40.24,
+          "end": 40.44
+        }
+      ],
+      "displayEnd": 40.66
+    },
+    {
+      "start": 40.76,
+      "end": 41.28,
+      "text": "The more of your",
+      "words": [
+        {
+          "word": "The",
+          "start": 40.76,
+          "end": 40.82
+        },
+        {
+          "word": "more",
+          "start": 40.82,
+          "end": 41.06
+        },
+        {
+          "word": "of",
+          "start": 41.06,
+          "end": 41.18
+        },
+        {
+          "word": "your",
+          "start": 41.18,
+          "end": 41.28
+        }
+      ],
+      "displayEnd": 41.26
+    },
+    {
+      "start": 41.28,
+      "end": 42.14,
+      "text": "brain that's working when",
+      "words": [
+        {
+          "word": "brain",
+          "start": 41.28,
+          "end": 41.5
+        },
+        {
+          "word": "that's",
+          "start": 41.5,
+          "end": 41.7
+        },
+        {
+          "word": "working",
+          "start": 41.7,
+          "end": 41.94
+        },
+        {
+          "word": "when",
+          "start": 41.94,
+          "end": 42.14
+        }
+      ],
+      "displayEnd": 42.12
+    },
+    {
+      "start": 42.14,
+      "end": 42.92,
+      "text": "something comes in,",
+      "words": [
+        {
+          "word": "something",
+          "start": 42.14,
+          "end": 42.38
+        },
+        {
+          "word": "comes",
+          "start": 42.38,
+          "end": 42.64
+        },
+        {
+          "word": "in,",
+          "start": 42.64,
+          "end": 42.92
+        }
+      ],
+      "displayEnd": 43.14
+    },
+    {
+      "start": 43.16,
+      "end": 44.14,
+      "text": "the stronger the memory.",
+      "words": [
+        {
+          "word": "the",
+          "start": 43.16,
+          "end": 43.24
+        },
+        {
+          "word": "stronger",
+          "start": 43.24,
+          "end": 43.6
+        },
+        {
+          "word": "the",
+          "start": 43.6,
+          "end": 43.84
+        },
+        {
+          "word": "memory.",
+          "start": 43.84,
+          "end": 44.14
+        }
+      ],
+      "displayEnd": 44.36
+    },
+    {
+      "start": 44.44,
+      "end": 45.06,
+      "text": "Kids who learn their",
+      "words": [
+        {
+          "word": "Kids",
+          "start": 44.44,
+          "end": 44.58
+        },
+        {
+          "word": "who",
+          "start": 44.58,
+          "end": 44.76
+        },
+        {
+          "word": "learn",
+          "start": 44.76,
+          "end": 44.9
+        },
+        {
+          "word": "their",
+          "start": 44.9,
+          "end": 45.06
+        }
+      ],
+      "displayEnd": 45.04
+    },
+    {
+      "start": 45.06,
+      "end": 46.04,
+      "text": "letters by writing them",
+      "words": [
+        {
+          "word": "letters",
+          "start": 45.06,
+          "end": 45.28
+        },
+        {
+          "word": "by",
+          "start": 45.28,
+          "end": 45.5
+        },
+        {
+          "word": "writing",
+          "start": 45.5,
+          "end": 45.8
+        },
+        {
+          "word": "them",
+          "start": 45.8,
+          "end": 46.04
+        }
+      ],
+      "displayEnd": 46.02
+    },
+    {
+      "start": 46.04,
+      "end": 47.18,
+      "text": "recognize them better than",
+      "words": [
+        {
+          "word": "recognize",
+          "start": 46.04,
+          "end": 46.48
+        },
+        {
+          "word": "them",
+          "start": 46.48,
+          "end": 46.78
+        },
+        {
+          "word": "better",
+          "start": 46.78,
+          "end": 46.94
+        },
+        {
+          "word": "than",
+          "start": 46.94,
+          "end": 47.18
+        }
+      ],
+      "displayEnd": 47.16
+    },
+    {
+      "start": 47.18,
+      "end": 47.92,
+      "text": "kids who type them,",
+      "words": [
+        {
+          "word": "kids",
+          "start": 47.18,
+          "end": 47.34
+        },
+        {
+          "word": "who",
+          "start": 47.34,
+          "end": 47.52
+        },
+        {
+          "word": "type",
+          "start": 47.52,
+          "end": 47.7
+        },
+        {
+          "word": "them,",
+          "start": 47.7,
+          "end": 47.92
+        }
+      ],
+      "displayEnd": 48.04
+    },
+    {
+      "start": 48.06,
+      "end": 49.2,
+      "text": "and adults remember more",
+      "words": [
+        {
+          "word": "and",
+          "start": 48.06,
+          "end": 48.22
+        },
+        {
+          "word": "adults",
+          "start": 48.22,
+          "end": 48.52
+        },
+        {
+          "word": "remember",
+          "start": 48.52,
+          "end": 48.88
+        },
+        {
+          "word": "more",
+          "start": 48.88,
+          "end": 49.2
+        }
+      ],
+      "displayEnd": 49.18
+    },
+    {
+      "start": 49.2,
+      "end": 49.82,
+      "text": "of the words they",
+      "words": [
+        {
+          "word": "of",
+          "start": 49.2,
+          "end": 49.32
+        },
+        {
+          "word": "the",
+          "start": 49.32,
+          "end": 49.44
+        },
+        {
+          "word": "words",
+          "start": 49.44,
+          "end": 49.64
+        },
+        {
+          "word": "they",
+          "start": 49.64,
+          "end": 49.82
+        }
+      ],
+      "displayEnd": 49.8
+    },
+    {
+      "start": 49.82,
+      "end": 50.5,
+      "text": "write by hand.",
+      "words": [
+        {
+          "word": "write",
+          "start": 49.82,
+          "end": 50.0
+        },
+        {
+          "word": "by",
+          "start": 50.0,
+          "end": 50.2
+        },
+        {
+          "word": "hand.",
+          "start": 50.2,
+          "end": 50.5
+        }
+      ],
+      "displayEnd": 50.72
+    },
+    {
+      "start": 50.92,
+      "end": 52.02,
+      "text": "Handwriting also slows you",
+      "words": [
+        {
+          "word": "Handwriting",
+          "start": 50.92,
+          "end": 51.22
+        },
+        {
+          "word": "also",
+          "start": 51.22,
+          "end": 51.52
+        },
+        {
+          "word": "slows",
+          "start": 51.52,
+          "end": 51.86
+        },
+        {
+          "word": "you",
+          "start": 51.86,
+          "end": 52.02
+        }
+      ],
+      "displayEnd": 52.0
+    },
+    {
+      "start": 52.02,
+      "end": 52.78,
+      "text": "down just enough",
+      "words": [
+        {
+          "word": "down",
+          "start": 52.02,
+          "end": 52.24
+        },
+        {
+          "word": "just",
+          "start": 52.24,
+          "end": 52.52
+        },
+        {
+          "word": "enough",
+          "start": 52.52,
+          "end": 52.78
+        }
+      ],
+      "displayEnd": 52.76
+    },
+    {
+      "start": 52.78,
+      "end": 53.16,
+      "text": "to think.",
+      "words": [
+        {
+          "word": "to",
+          "start": 52.78,
+          "end": 52.98
+        },
+        {
+          "word": "think.",
+          "start": 52.98,
+          "end": 53.16
+        }
+      ],
+      "displayEnd": 53.38
+    },
+    {
+      "start": 53.44,
+      "end": 54.0,
+      "text": "You can't catch",
+      "words": [
+        {
+          "word": "You",
+          "start": 53.44,
+          "end": 53.54
+        },
+        {
+          "word": "can't",
+          "start": 53.54,
+          "end": 53.84
+        },
+        {
+          "word": "catch",
+          "start": 53.84,
+          "end": 54.0
+        }
+      ],
+      "displayEnd": 53.98
+    },
+    {
+      "start": 54.0,
+      "end": 54.72,
+      "text": "every word,",
+      "words": [
+        {
+          "word": "every",
+          "start": 54.0,
+          "end": 54.34
+        },
+        {
+          "word": "word,",
+          "start": 54.34,
+          "end": 54.72
+        }
+      ],
+      "displayEnd": 54.82
+    },
+    {
+      "start": 54.84,
+      "end": 55.58,
+      "text": "so your brain has",
+      "words": [
+        {
+          "word": "so",
+          "start": 54.84,
+          "end": 55.04
+        },
+        {
+          "word": "your",
+          "start": 55.04,
+          "end": 55.16
+        },
+        {
+          "word": "brain",
+          "start": 55.16,
+          "end": 55.4
+        },
+        {
+          "word": "has",
+          "start": 55.4,
+          "end": 55.58
+        }
+      ],
+      "displayEnd": 55.56
+    },
+    {
+      "start": 55.58,
+      "end": 56.46,
+      "text": "to choose what matters",
+      "words": [
+        {
+          "word": "to",
+          "start": 55.58,
+          "end": 55.72
+        },
+        {
+          "word": "choose",
+          "start": 55.72,
+          "end": 55.94
+        },
+        {
+          "word": "what",
+          "start": 55.94,
+          "end": 56.16
+        },
+        {
+          "word": "matters",
+          "start": 56.16,
+          "end": 56.46
+        }
+      ],
+      "displayEnd": 56.44
+    },
+    {
+      "start": 56.46,
+      "end": 57.32,
+      "text": "and say it your",
+      "words": [
+        {
+          "word": "and",
+          "start": 56.46,
+          "end": 56.86
+        },
+        {
+          "word": "say",
+          "start": 56.86,
+          "end": 57.08
+        },
+        {
+          "word": "it",
+          "start": 57.08,
+          "end": 57.2
+        },
+        {
+          "word": "your",
+          "start": 57.2,
+          "end": 57.32
+        }
+      ],
+      "displayEnd": 57.3
+    },
+    {
+      "start": 57.32,
+      "end": 57.8,
+      "text": "own way,",
+      "words": [
+        {
+          "word": "own",
+          "start": 57.32,
+          "end": 57.48
+        },
+        {
+          "word": "way,",
+          "start": 57.48,
+          "end": 57.8
+        }
+      ],
+      "displayEnd": 57.92
+    },
+    {
+      "start": 57.94,
+      "end": 58.82,
+      "text": "and that's where real",
+      "words": [
+        {
+          "word": "and",
+          "start": 57.94,
+          "end": 58.14
+        },
+        {
+          "word": "that's",
+          "start": 58.14,
+          "end": 58.38
+        },
+        {
+          "word": "where",
+          "start": 58.38,
+          "end": 58.54
+        },
+        {
+          "word": "real",
+          "start": 58.54,
+          "end": 58.82
+        }
+      ],
+      "displayEnd": 58.8
+    },
+    {
+      "start": 58.82,
+      "end": 59.7,
+      "text": "understanding happens.",
+      "words": [
+        {
+          "word": "understanding",
+          "start": 58.82,
+          "end": 59.26
+        },
+        {
+          "word": "happens.",
+          "start": 59.26,
+          "end": 59.7
+        }
+      ],
+      "displayEnd": 59.92
+    },
+    {
+      "start": 60.18,
+      "end": 60.66,
+      "text": "This doesn't make",
+      "words": [
+        {
+          "word": "This",
+          "start": 60.18,
+          "end": 60.26
+        },
+        {
+          "word": "doesn't",
+          "start": 60.26,
+          "end": 60.52
+        },
+        {
+          "word": "make",
+          "start": 60.52,
+          "end": 60.66
+        }
+      ],
+      "displayEnd": 60.64
+    },
+    {
+      "start": 60.66,
+      "end": 61.28,
+      "text": "typing bad.",
+      "words": [
+        {
+          "word": "typing",
+          "start": 60.66,
+          "end": 60.98
+        },
+        {
+          "word": "bad.",
+          "start": 60.98,
+          "end": 61.28
+        }
+      ],
+      "displayEnd": 61.5
+    },
+    {
+      "start": 61.62,
+      "end": 62.3,
+      "text": "When you need speed",
+      "words": [
+        {
+          "word": "When",
+          "start": 61.62,
+          "end": 61.7
+        },
+        {
+          "word": "you",
+          "start": 61.7,
+          "end": 61.8
+        },
+        {
+          "word": "need",
+          "start": 61.8,
+          "end": 61.96
+        },
+        {
+          "word": "speed",
+          "start": 61.96,
+          "end": 62.3
+        }
+      ],
+      "displayEnd": 62.28
+    },
+    {
+      "start": 62.3,
+      "end": 62.96,
+      "text": "or have a lot",
+      "words": [
+        {
+          "word": "or",
+          "start": 62.3,
+          "end": 62.58
+        },
+        {
+          "word": "have",
+          "start": 62.58,
+          "end": 62.74
+        },
+        {
+          "word": "a",
+          "start": 62.74,
+          "end": 62.84
+        },
+        {
+          "word": "lot",
+          "start": 62.84,
+          "end": 62.96
+        }
+      ],
+      "displayEnd": 62.94
+    },
+    {
+      "start": 62.96,
+      "end": 63.58,
+      "text": "to write down,",
+      "words": [
+        {
+          "word": "to",
+          "start": 62.96,
+          "end": 63.12
+        },
+        {
+          "word": "write",
+          "start": 63.12,
+          "end": 63.26
+        },
+        {
+          "word": "down,",
+          "start": 63.26,
+          "end": 63.58
+        }
+      ],
+      "displayEnd": 63.8
+    },
+    {
+      "start": 63.84,
+      "end": 64.46,
+      "text": "nothing beats it.",
+      "words": [
+        {
+          "word": "nothing",
+          "start": 63.84,
+          "end": 64.02
+        },
+        {
+          "word": "beats",
+          "start": 64.02,
+          "end": 64.26
+        },
+        {
+          "word": "it.",
+          "start": 64.26,
+          "end": 64.46
+        }
+      ],
+      "displayEnd": 64.68
+    },
+    {
+      "start": 64.7,
+      "end": 65.14,
+      "text": "But when you want",
+      "words": [
+        {
+          "word": "But",
+          "start": 64.7,
+          "end": 64.78
+        },
+        {
+          "word": "when",
+          "start": 64.78,
+          "end": 64.88
+        },
+        {
+          "word": "you",
+          "start": 64.88,
+          "end": 64.98
+        },
+        {
+          "word": "want",
+          "start": 64.98,
+          "end": 65.14
+        }
+      ],
+      "displayEnd": 65.12
+    },
+    {
+      "start": 65.14,
+      "end": 65.84,
+      "text": "something to stick,",
+      "words": [
+        {
+          "word": "something",
+          "start": 65.14,
+          "end": 65.36
+        },
+        {
+          "word": "to",
+          "start": 65.36,
+          "end": 65.52
+        },
+        {
+          "word": "stick,",
+          "start": 65.52,
+          "end": 65.84
+        }
+      ],
+      "displayEnd": 66.06
+    },
+    {
+      "start": 66.18,
+      "end": 66.84,
+      "text": "writing it by hand",
+      "words": [
+        {
+          "word": "writing",
+          "start": 66.18,
+          "end": 66.3
+        },
+        {
+          "word": "it",
+          "start": 66.3,
+          "end": 66.46
+        },
+        {
+          "word": "by",
+          "start": 66.46,
+          "end": 66.56
+        },
+        {
+          "word": "hand",
+          "start": 66.56,
+          "end": 66.84
+        }
+      ],
+      "displayEnd": 66.82
+    },
+    {
+      "start": 66.84,
+      "end": 67.7,
+      "text": "gives your brain much",
+      "words": [
+        {
+          "word": "gives",
+          "start": 66.84,
+          "end": 67.02
+        },
+        {
+          "word": "your",
+          "start": 67.02,
+          "end": 67.18
+        },
+        {
+          "word": "brain",
+          "start": 67.18,
+          "end": 67.42
+        },
+        {
+          "word": "much",
+          "start": 67.42,
+          "end": 67.7
+        }
+      ],
+      "displayEnd": 67.68
+    },
+    {
+      "start": 67.7,
+      "end": 68.58,
+      "text": "more to grab onto.",
+      "words": [
+        {
+          "word": "more",
+          "start": 67.7,
+          "end": 67.98
+        },
+        {
+          "word": "to",
+          "start": 67.98,
+          "end": 68.08
+        },
+        {
+          "word": "grab",
+          "start": 68.08,
+          "end": 68.28
+        },
+        {
+          "word": "onto.",
+          "start": 68.28,
+          "end": 68.58
+        }
+      ],
+      "displayEnd": 68.8
+    },
+    {
+      "start": 69.06,
+      "end": 69.7,
+      "text": "You may never see",
+      "words": [
+        {
+          "word": "You",
+          "start": 69.06,
+          "end": 69.16
+        },
+        {
+          "word": "may",
+          "start": 69.16,
+          "end": 69.28
+        },
+        {
+          "word": "never",
+          "start": 69.28,
+          "end": 69.52
+        },
+        {
+          "word": "see",
+          "start": 69.52,
+          "end": 69.7
+        }
+      ],
+      "displayEnd": 69.68
+    },
+    {
+      "start": 69.7,
+      "end": 70.36,
+      "text": "this account on your",
+      "words": [
+        {
+          "word": "this",
+          "start": 69.7,
+          "end": 69.84
+        },
+        {
+          "word": "account",
+          "start": 69.84,
+          "end": 70.08
+        },
+        {
+          "word": "on",
+          "start": 70.08,
+          "end": 70.24
+        },
+        {
+          "word": "your",
+          "start": 70.24,
+          "end": 70.36
+        }
+      ],
+      "displayEnd": 70.34
+    },
+    {
+      "start": 70.36,
+      "end": 70.78,
+      "text": "feed again,",
+      "words": [
+        {
+          "word": "feed",
+          "start": 70.36,
+          "end": 70.5
+        },
+        {
+          "word": "again,",
+          "start": 70.5,
+          "end": 70.78
+        }
+      ],
+      "displayEnd": 70.96
+    },
+    {
+      "start": 70.98,
+      "end": 71.56,
+      "text": "so make sure you",
+      "words": [
+        {
+          "word": "so",
+          "start": 70.98,
+          "end": 71.12
+        },
+        {
+          "word": "make",
+          "start": 71.12,
+          "end": 71.26
+        },
+        {
+          "word": "sure",
+          "start": 71.26,
+          "end": 71.4
+        },
+        {
+          "word": "you",
+          "start": 71.4,
+          "end": 71.56
+        }
+      ],
+      "displayEnd": 71.54
+    },
+    {
+      "start": 71.56,
+      "end": 72.32,
+      "text": "follow me so you",
+      "words": [
+        {
+          "word": "follow",
+          "start": 71.56,
+          "end": 71.76
+        },
+        {
+          "word": "me",
+          "start": 71.76,
+          "end": 72.0
+        },
+        {
+          "word": "so",
+          "start": 72.0,
+          "end": 72.2
+        },
+        {
+          "word": "you",
+          "start": 72.2,
+          "end": 72.32
+        }
+      ],
+      "displayEnd": 72.3
+    },
+    {
+      "start": 72.32,
+      "end": 73.02,
+      "text": "see more videos",
+      "words": [
+        {
+          "word": "see",
+          "start": 72.32,
+          "end": 72.46
+        },
+        {
+          "word": "more",
+          "start": 72.46,
+          "end": 72.7
+        },
+        {
+          "word": "videos",
+          "start": 72.7,
+          "end": 73.02
+        }
+      ],
+      "displayEnd": 73.0
+    },
+    {
+      "start": 73.02,
+      "end": 73.54,
+      "text": "like this.",
+      "words": [
+        {
+          "word": "like",
+          "start": 73.02,
+          "end": 73.26
+        },
+        {
+          "word": "this.",
+          "start": 73.26,
+          "end": 73.54
+        }
+      ],
+      "displayEnd": 73.94
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.28,
+      "text": "Brain science shows that writing by hand switches on big areas of your brain that go almost quiet when you type.",
+      "words": [
+        {
+          "word": "Brain",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "science",
+          "start": 0.3,
+          "end": 0.54
+        },
+        {
+          "word": "shows",
+          "start": 0.54,
+          "end": 0.84
+        },
+        {
+          "word": "that",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "word": "writing",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "word": "by",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "word": "hand",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "word": "switches",
+          "start": 1.8,
+          "end": 2.14
+        },
+        {
+          "word": "on",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "word": "big",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "word": "areas",
+          "start": 2.7,
+          "end": 3.1
+        },
+        {
+          "word": "of",
+          "start": 3.1,
+          "end": 3.26
+        },
+        {
+          "word": "your",
+          "start": 3.26,
+          "end": 3.38
+        },
+        {
+          "word": "brain",
+          "start": 3.38,
+          "end": 3.66
+        },
+        {
+          "word": "that",
+          "start": 3.66,
+          "end": 3.86
+        },
+        {
+          "word": "go",
+          "start": 3.86,
+          "end": 4.02
+        },
+        {
+          "word": "almost",
+          "start": 4.02,
+          "end": 4.36
+        },
+        {
+          "word": "quiet",
+          "start": 4.36,
+          "end": 4.72
+        },
+        {
+          "word": "when",
+          "start": 4.72,
+          "end": 4.96
+        },
+        {
+          "word": "you",
+          "start": 4.96,
+          "end": 5.08
+        },
+        {
+          "word": "type.",
+          "start": 5.08,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "start": 5.74,
+      "end": 10.98,
+      "text": "For your brain, handwriting isn't just slow typing. It's a totally different event. Each letter you draw",
+      "words": [
+        {
+          "word": "For",
+          "start": 5.74,
+          "end": 5.8
+        },
+        {
+          "word": "your",
+          "start": 5.8,
+          "end": 5.94
+        },
+        {
+          "word": "brain,",
+          "start": 5.94,
+          "end": 6.26
+        },
+        {
+          "word": "handwriting",
+          "start": 6.5,
+          "end": 6.78
+        },
+        {
+          "word": "isn't",
+          "start": 6.78,
+          "end": 7.14
+        },
+        {
+          "word": "just",
+          "start": 7.14,
+          "end": 7.38
+        },
+        {
+          "word": "slow",
+          "start": 7.38,
+          "end": 7.76
+        },
+        {
+          "word": "typing.",
+          "start": 7.76,
+          "end": 8.12
+        },
+        {
+          "word": "It's",
+          "start": 8.42,
+          "end": 8.58
+        },
+        {
+          "word": "a",
+          "start": 8.58,
+          "end": 8.7
+        },
+        {
+          "word": "totally",
+          "start": 8.7,
+          "end": 9.02
+        },
+        {
+          "word": "different",
+          "start": 9.02,
+          "end": 9.44
+        },
+        {
+          "word": "event.",
+          "start": 9.44,
+          "end": 9.84
+        },
+        {
+          "word": "Each",
+          "start": 10.14,
+          "end": 10.3
+        },
+        {
+          "word": "letter",
+          "start": 10.3,
+          "end": 10.52
+        },
+        {
+          "word": "you",
+          "start": 10.52,
+          "end": 10.74
+        },
+        {
+          "word": "draw",
+          "start": 10.74,
+          "end": 10.98
+        }
+      ]
+    },
+    {
+      "start": 10.98,
+      "end": 16.7,
+      "text": "is its own exact movement, and your brain has to see it, feel it, and guide it all at the same time.",
+      "words": [
+        {
+          "word": "is",
+          "start": 10.98,
+          "end": 11.24
+        },
+        {
+          "word": "its",
+          "start": 11.24,
+          "end": 11.38
+        },
+        {
+          "word": "own",
+          "start": 11.38,
+          "end": 11.62
+        },
+        {
+          "word": "exact",
+          "start": 11.62,
+          "end": 12.12
+        },
+        {
+          "word": "movement,",
+          "start": 12.12,
+          "end": 12.58
+        },
+        {
+          "word": "and",
+          "start": 12.82,
+          "end": 12.92
+        },
+        {
+          "word": "your",
+          "start": 12.92,
+          "end": 13.06
+        },
+        {
+          "word": "brain",
+          "start": 13.06,
+          "end": 13.32
+        },
+        {
+          "word": "has",
+          "start": 13.32,
+          "end": 13.52
+        },
+        {
+          "word": "to",
+          "start": 13.52,
+          "end": 13.7
+        },
+        {
+          "word": "see",
+          "start": 13.7,
+          "end": 13.96
+        },
+        {
+          "word": "it,",
+          "start": 13.96,
+          "end": 14.16
+        },
+        {
+          "word": "feel",
+          "start": 14.28,
+          "end": 14.48
+        },
+        {
+          "word": "it,",
+          "start": 14.48,
+          "end": 14.74
+        },
+        {
+          "word": "and",
+          "start": 14.84,
+          "end": 15.06
+        },
+        {
+          "word": "guide",
+          "start": 15.06,
+          "end": 15.34
+        },
+        {
+          "word": "it",
+          "start": 15.34,
+          "end": 15.64
+        },
+        {
+          "word": "all",
+          "start": 15.64,
+          "end": 15.86
+        },
+        {
+          "word": "at",
+          "start": 15.86,
+          "end": 15.98
+        },
+        {
+          "word": "the",
+          "start": 15.98,
+          "end": 16.1
+        },
+        {
+          "word": "same",
+          "start": 16.1,
+          "end": 16.28
+        },
+        {
+          "word": "time.",
+          "start": 16.28,
+          "end": 16.7
+        }
+      ]
+    },
+    {
+      "start": 17.16,
+      "end": 22.48,
+      "text": "Studies show that when you write by hand, the areas for movement, sight, and touch link up into one big",
+      "words": [
+        {
+          "word": "Studies",
+          "start": 17.16,
+          "end": 17.16
+        },
+        {
+          "word": "show",
+          "start": 17.16,
+          "end": 17.4
+        },
+        {
+          "word": "that",
+          "start": 17.4,
+          "end": 17.52
+        },
+        {
+          "word": "when",
+          "start": 17.52,
+          "end": 17.64
+        },
+        {
+          "word": "you",
+          "start": 17.64,
+          "end": 17.78
+        },
+        {
+          "word": "write",
+          "start": 17.78,
+          "end": 17.92
+        },
+        {
+          "word": "by",
+          "start": 17.92,
+          "end": 18.1
+        },
+        {
+          "word": "hand,",
+          "start": 18.1,
+          "end": 18.5
+        },
+        {
+          "word": "the",
+          "start": 18.68,
+          "end": 18.76
+        },
+        {
+          "word": "areas",
+          "start": 18.76,
+          "end": 19.08
+        },
+        {
+          "word": "for",
+          "start": 19.08,
+          "end": 19.32
+        },
+        {
+          "word": "movement,",
+          "start": 19.32,
+          "end": 19.7
+        },
+        {
+          "word": "sight,",
+          "start": 19.96,
+          "end": 20.2
+        },
+        {
+          "word": "and",
+          "start": 20.5,
+          "end": 20.6
+        },
+        {
+          "word": "touch",
+          "start": 20.6,
+          "end": 20.9
+        },
+        {
+          "word": "link",
+          "start": 20.9,
+          "end": 21.28
+        },
+        {
+          "word": "up",
+          "start": 21.28,
+          "end": 21.48
+        },
+        {
+          "word": "into",
+          "start": 21.48,
+          "end": 21.74
+        },
+        {
+          "word": "one",
+          "start": 21.74,
+          "end": 22.1
+        },
+        {
+          "word": "big",
+          "start": 22.1,
+          "end": 22.48
+        }
+      ]
+    },
+    {
+      "start": 22.48,
+      "end": 27.34,
+      "text": "connected network, and they pulse together in the slow rhythms your brain uses to soak up new",
+      "words": [
+        {
+          "word": "connected",
+          "start": 22.48,
+          "end": 23.04
+        },
+        {
+          "word": "network,",
+          "start": 23.04,
+          "end": 23.5
+        },
+        {
+          "word": "and",
+          "start": 23.68,
+          "end": 23.86
+        },
+        {
+          "word": "they",
+          "start": 23.86,
+          "end": 23.98
+        },
+        {
+          "word": "pulse",
+          "start": 23.98,
+          "end": 24.24
+        },
+        {
+          "word": "together",
+          "start": 24.24,
+          "end": 24.58
+        },
+        {
+          "word": "in",
+          "start": 24.58,
+          "end": 24.84
+        },
+        {
+          "word": "the",
+          "start": 24.84,
+          "end": 24.96
+        },
+        {
+          "word": "slow",
+          "start": 24.96,
+          "end": 25.34
+        },
+        {
+          "word": "rhythms",
+          "start": 25.34,
+          "end": 25.7
+        },
+        {
+          "word": "your",
+          "start": 25.7,
+          "end": 25.92
+        },
+        {
+          "word": "brain",
+          "start": 25.92,
+          "end": 26.14
+        },
+        {
+          "word": "uses",
+          "start": 26.14,
+          "end": 26.42
+        },
+        {
+          "word": "to",
+          "start": 26.42,
+          "end": 26.74
+        },
+        {
+          "word": "soak",
+          "start": 26.74,
+          "end": 27.0
+        },
+        {
+          "word": "up",
+          "start": 27.0,
+          "end": 27.16
+        },
+        {
+          "word": "new",
+          "start": 27.16,
+          "end": 27.34
+        }
+      ]
+    },
+    {
+      "start": 27.34,
+      "end": 33.36,
+      "text": "information and form memories. On a keyboard, each letter is the same easy tap. That's exactly why",
+      "words": [
+        {
+          "word": "information",
+          "start": 27.34,
+          "end": 27.7
+        },
+        {
+          "word": "and",
+          "start": 27.7,
+          "end": 28.22
+        },
+        {
+          "word": "form",
+          "start": 28.22,
+          "end": 28.58
+        },
+        {
+          "word": "memories.",
+          "start": 28.58,
+          "end": 28.98
+        },
+        {
+          "word": "On",
+          "start": 29.54,
+          "end": 29.58
+        },
+        {
+          "word": "a",
+          "start": 29.58,
+          "end": 29.7
+        },
+        {
+          "word": "keyboard,",
+          "start": 29.7,
+          "end": 30.06
+        },
+        {
+          "word": "each",
+          "start": 30.38,
+          "end": 30.48
+        },
+        {
+          "word": "letter",
+          "start": 30.48,
+          "end": 30.74
+        },
+        {
+          "word": "is",
+          "start": 30.74,
+          "end": 30.94
+        },
+        {
+          "word": "the",
+          "start": 30.94,
+          "end": 31.12
+        },
+        {
+          "word": "same",
+          "start": 31.12,
+          "end": 31.46
+        },
+        {
+          "word": "easy",
+          "start": 31.46,
+          "end": 31.86
+        },
+        {
+          "word": "tap.",
+          "start": 31.86,
+          "end": 32.18
+        },
+        {
+          "word": "That's",
+          "start": 32.5,
+          "end": 32.68
+        },
+        {
+          "word": "exactly",
+          "start": 32.68,
+          "end": 33.02
+        },
+        {
+          "word": "why",
+          "start": 33.02,
+          "end": 33.36
+        }
+      ]
+    },
+    {
+      "start": 33.36,
+      "end": 39.18,
+      "text": "typing is so quick, but with less to see, feel, and guide, that network stays much quieter. That's why",
+      "words": [
+        {
+          "word": "typing",
+          "start": 33.36,
+          "end": 33.62
+        },
+        {
+          "word": "is",
+          "start": 33.62,
+          "end": 33.8
+        },
+        {
+          "word": "so",
+          "start": 33.8,
+          "end": 33.94
+        },
+        {
+          "word": "quick,",
+          "start": 33.94,
+          "end": 34.2
+        },
+        {
+          "word": "but",
+          "start": 34.44,
+          "end": 34.58
+        },
+        {
+          "word": "with",
+          "start": 34.58,
+          "end": 34.76
+        },
+        {
+          "word": "less",
+          "start": 34.76,
+          "end": 34.96
+        },
+        {
+          "word": "to",
+          "start": 34.96,
+          "end": 35.18
+        },
+        {
+          "word": "see,",
+          "start": 35.18,
+          "end": 35.48
+        },
+        {
+          "word": "feel,",
+          "start": 35.7,
+          "end": 35.92
+        },
+        {
+          "word": "and",
+          "start": 36.1,
+          "end": 36.24
+        },
+        {
+          "word": "guide,",
+          "start": 36.24,
+          "end": 36.56
+        },
+        {
+          "word": "that",
+          "start": 36.84,
+          "end": 36.96
+        },
+        {
+          "word": "network",
+          "start": 36.96,
+          "end": 37.3
+        },
+        {
+          "word": "stays",
+          "start": 37.3,
+          "end": 37.6
+        },
+        {
+          "word": "much",
+          "start": 37.6,
+          "end": 37.96
+        },
+        {
+          "word": "quieter.",
+          "start": 37.96,
+          "end": 38.4
+        },
+        {
+          "word": "That's",
+          "start": 38.84,
+          "end": 39.04
+        },
+        {
+          "word": "why",
+          "start": 39.04,
+          "end": 39.18
+        }
+      ]
+    },
+    {
+      "start": 39.18,
+      "end": 42.92,
+      "text": "handwriting matters when you learn. The more of your brain that's working when something comes in,",
+      "words": [
+        {
+          "word": "handwriting",
+          "start": 39.18,
+          "end": 39.5
+        },
+        {
+          "word": "matters",
+          "start": 39.5,
+          "end": 39.86
+        },
+        {
+          "word": "when",
+          "start": 39.86,
+          "end": 40.1
+        },
+        {
+          "word": "you",
+          "start": 40.1,
+          "end": 40.24
+        },
+        {
+          "word": "learn.",
+          "start": 40.24,
+          "end": 40.44
+        },
+        {
+          "word": "The",
+          "start": 40.76,
+          "end": 40.82
+        },
+        {
+          "word": "more",
+          "start": 40.82,
+          "end": 41.06
+        },
+        {
+          "word": "of",
+          "start": 41.06,
+          "end": 41.18
+        },
+        {
+          "word": "your",
+          "start": 41.18,
+          "end": 41.28
+        },
+        {
+          "word": "brain",
+          "start": 41.28,
+          "end": 41.5
+        },
+        {
+          "word": "that's",
+          "start": 41.5,
+          "end": 41.7
+        },
+        {
+          "word": "working",
+          "start": 41.7,
+          "end": 41.94
+        },
+        {
+          "word": "when",
+          "start": 41.94,
+          "end": 42.14
+        },
+        {
+          "word": "something",
+          "start": 42.14,
+          "end": 42.38
+        },
+        {
+          "word": "comes",
+          "start": 42.38,
+          "end": 42.64
+        },
+        {
+          "word": "in,",
+          "start": 42.64,
+          "end": 42.92
+        }
+      ]
+    },
+    {
+      "start": 43.16,
+      "end": 46.94,
+      "text": "the stronger the memory. Kids who learn their letters by writing them recognize them better",
+      "words": [
+        {
+          "word": "the",
+          "start": 43.16,
+          "end": 43.24
+        },
+        {
+          "word": "stronger",
+          "start": 43.24,
+          "end": 43.6
+        },
+        {
+          "word": "the",
+          "start": 43.6,
+          "end": 43.84
+        },
+        {
+          "word": "memory.",
+          "start": 43.84,
+          "end": 44.14
+        },
+        {
+          "word": "Kids",
+          "start": 44.44,
+          "end": 44.58
+        },
+        {
+          "word": "who",
+          "start": 44.58,
+          "end": 44.76
+        },
+        {
+          "word": "learn",
+          "start": 44.76,
+          "end": 44.9
+        },
+        {
+          "word": "their",
+          "start": 44.9,
+          "end": 45.06
+        },
+        {
+          "word": "letters",
+          "start": 45.06,
+          "end": 45.28
+        },
+        {
+          "word": "by",
+          "start": 45.28,
+          "end": 45.5
+        },
+        {
+          "word": "writing",
+          "start": 45.5,
+          "end": 45.8
+        },
+        {
+          "word": "them",
+          "start": 45.8,
+          "end": 46.04
+        },
+        {
+          "word": "recognize",
+          "start": 46.04,
+          "end": 46.48
+        },
+        {
+          "word": "them",
+          "start": 46.48,
+          "end": 46.78
+        },
+        {
+          "word": "better",
+          "start": 46.78,
+          "end": 46.94
+        }
+      ]
+    },
+    {
+      "start": 46.94,
+      "end": 51.52,
+      "text": "than kids who type them, and adults remember more of the words they write by hand. Handwriting also",
+      "words": [
+        {
+          "word": "than",
+          "start": 46.94,
+          "end": 47.18
+        },
+        {
+          "word": "kids",
+          "start": 47.18,
+          "end": 47.34
+        },
+        {
+          "word": "who",
+          "start": 47.34,
+          "end": 47.52
+        },
+        {
+          "word": "type",
+          "start": 47.52,
+          "end": 47.7
+        },
+        {
+          "word": "them,",
+          "start": 47.7,
+          "end": 47.92
+        },
+        {
+          "word": "and",
+          "start": 48.06,
+          "end": 48.22
+        },
+        {
+          "word": "adults",
+          "start": 48.22,
+          "end": 48.52
+        },
+        {
+          "word": "remember",
+          "start": 48.52,
+          "end": 48.88
+        },
+        {
+          "word": "more",
+          "start": 48.88,
+          "end": 49.2
+        },
+        {
+          "word": "of",
+          "start": 49.2,
+          "end": 49.32
+        },
+        {
+          "word": "the",
+          "start": 49.32,
+          "end": 49.44
+        },
+        {
+          "word": "words",
+          "start": 49.44,
+          "end": 49.64
+        },
+        {
+          "word": "they",
+          "start": 49.64,
+          "end": 49.82
+        },
+        {
+          "word": "write",
+          "start": 49.82,
+          "end": 50.0
+        },
+        {
+          "word": "by",
+          "start": 50.0,
+          "end": 50.2
+        },
+        {
+          "word": "hand.",
+          "start": 50.2,
+          "end": 50.5
+        },
+        {
+          "word": "Handwriting",
+          "start": 50.92,
+          "end": 51.22
+        },
+        {
+          "word": "also",
+          "start": 51.22,
+          "end": 51.52
+        }
+      ]
+    },
+    {
+      "start": 51.52,
+      "end": 56.16,
+      "text": "slows you down just enough to think. You can't catch every word, so your brain has to choose what",
+      "words": [
+        {
+          "word": "slows",
+          "start": 51.52,
+          "end": 51.86
+        },
+        {
+          "word": "you",
+          "start": 51.86,
+          "end": 52.02
+        },
+        {
+          "word": "down",
+          "start": 52.02,
+          "end": 52.24
+        },
+        {
+          "word": "just",
+          "start": 52.24,
+          "end": 52.52
+        },
+        {
+          "word": "enough",
+          "start": 52.52,
+          "end": 52.78
+        },
+        {
+          "word": "to",
+          "start": 52.78,
+          "end": 52.98
+        },
+        {
+          "word": "think.",
+          "start": 52.98,
+          "end": 53.16
+        },
+        {
+          "word": "You",
+          "start": 53.44,
+          "end": 53.54
+        },
+        {
+          "word": "can't",
+          "start": 53.54,
+          "end": 53.84
+        },
+        {
+          "word": "catch",
+          "start": 53.84,
+          "end": 54.0
+        },
+        {
+          "word": "every",
+          "start": 54.0,
+          "end": 54.34
+        },
+        {
+          "word": "word,",
+          "start": 54.34,
+          "end": 54.72
+        },
+        {
+          "word": "so",
+          "start": 54.84,
+          "end": 55.04
+        },
+        {
+          "word": "your",
+          "start": 55.04,
+          "end": 55.16
+        },
+        {
+          "word": "brain",
+          "start": 55.16,
+          "end": 55.4
+        },
+        {
+          "word": "has",
+          "start": 55.4,
+          "end": 55.58
+        },
+        {
+          "word": "to",
+          "start": 55.58,
+          "end": 55.72
+        },
+        {
+          "word": "choose",
+          "start": 55.72,
+          "end": 55.94
+        },
+        {
+          "word": "what",
+          "start": 55.94,
+          "end": 56.16
+        }
+      ]
+    },
+    {
+      "start": 56.16,
+      "end": 60.98,
+      "text": "matters and say it your own way, and that's where real understanding happens. This doesn't make typing",
+      "words": [
+        {
+          "word": "matters",
+          "start": 56.16,
+          "end": 56.46
+        },
+        {
+          "word": "and",
+          "start": 56.46,
+          "end": 56.86
+        },
+        {
+          "word": "say",
+          "start": 56.86,
+          "end": 57.08
+        },
+        {
+          "word": "it",
+          "start": 57.08,
+          "end": 57.2
+        },
+        {
+          "word": "your",
+          "start": 57.2,
+          "end": 57.32
+        },
+        {
+          "word": "own",
+          "start": 57.32,
+          "end": 57.48
+        },
+        {
+          "word": "way,",
+          "start": 57.48,
+          "end": 57.8
+        },
+        {
+          "word": "and",
+          "start": 57.94,
+          "end": 58.14
+        },
+        {
+          "word": "that's",
+          "start": 58.14,
+          "end": 58.38
+        },
+        {
+          "word": "where",
+          "start": 58.38,
+          "end": 58.54
+        },
+        {
+          "word": "real",
+          "start": 58.54,
+          "end": 58.82
+        },
+        {
+          "word": "understanding",
+          "start": 58.82,
+          "end": 59.26
+        },
+        {
+          "word": "happens.",
+          "start": 59.26,
+          "end": 59.7
+        },
+        {
+          "word": "This",
+          "start": 60.18,
+          "end": 60.26
+        },
+        {
+          "word": "doesn't",
+          "start": 60.26,
+          "end": 60.52
+        },
+        {
+          "word": "make",
+          "start": 60.52,
+          "end": 60.66
+        },
+        {
+          "word": "typing",
+          "start": 60.66,
+          "end": 60.98
+        }
+      ]
+    },
+    {
+      "start": 60.98,
+      "end": 65.36,
+      "text": "bad. When you need speed or have a lot to write down, nothing beats it. But when you want something",
+      "words": [
+        {
+          "word": "bad.",
+          "start": 60.98,
+          "end": 61.28
+        },
+        {
+          "word": "When",
+          "start": 61.62,
+          "end": 61.7
+        },
+        {
+          "word": "you",
+          "start": 61.7,
+          "end": 61.8
+        },
+        {
+          "word": "need",
+          "start": 61.8,
+          "end": 61.96
+        },
+        {
+          "word": "speed",
+          "start": 61.96,
+          "end": 62.3
+        },
+        {
+          "word": "or",
+          "start": 62.3,
+          "end": 62.58
+        },
+        {
+          "word": "have",
+          "start": 62.58,
+          "end": 62.74
+        },
+        {
+          "word": "a",
+          "start": 62.74,
+          "end": 62.84
+        },
+        {
+          "word": "lot",
+          "start": 62.84,
+          "end": 62.96
+        },
+        {
+          "word": "to",
+          "start": 62.96,
+          "end": 63.12
+        },
+        {
+          "word": "write",
+          "start": 63.12,
+          "end": 63.26
+        },
+        {
+          "word": "down,",
+          "start": 63.26,
+          "end": 63.58
+        },
+        {
+          "word": "nothing",
+          "start": 63.84,
+          "end": 64.02
+        },
+        {
+          "word": "beats",
+          "start": 64.02,
+          "end": 64.26
+        },
+        {
+          "word": "it.",
+          "start": 64.26,
+          "end": 64.46
+        },
+        {
+          "word": "But",
+          "start": 64.7,
+          "end": 64.78
+        },
+        {
+          "word": "when",
+          "start": 64.78,
+          "end": 64.88
+        },
+        {
+          "word": "you",
+          "start": 64.88,
+          "end": 64.98
+        },
+        {
+          "word": "want",
+          "start": 64.98,
+          "end": 65.14
+        },
+        {
+          "word": "something",
+          "start": 65.14,
+          "end": 65.36
+        }
+      ]
+    },
+    {
+      "start": 65.36,
+      "end": 69.84,
+      "text": "to stick, writing it by hand gives your brain much more to grab onto. You may never see this",
+      "words": [
+        {
+          "word": "to",
+          "start": 65.36,
+          "end": 65.52
+        },
+        {
+          "word": "stick,",
+          "start": 65.52,
+          "end": 65.84
+        },
+        {
+          "word": "writing",
+          "start": 66.18,
+          "end": 66.3
+        },
+        {
+          "word": "it",
+          "start": 66.3,
+          "end": 66.46
+        },
+        {
+          "word": "by",
+          "start": 66.46,
+          "end": 66.56
+        },
+        {
+          "word": "hand",
+          "start": 66.56,
+          "end": 66.84
+        },
+        {
+          "word": "gives",
+          "start": 66.84,
+          "end": 67.02
+        },
+        {
+          "word": "your",
+          "start": 67.02,
+          "end": 67.18
+        },
+        {
+          "word": "brain",
+          "start": 67.18,
+          "end": 67.42
+        },
+        {
+          "word": "much",
+          "start": 67.42,
+          "end": 67.7
+        },
+        {
+          "word": "more",
+          "start": 67.7,
+          "end": 67.98
+        },
+        {
+          "word": "to",
+          "start": 67.98,
+          "end": 68.08
+        },
+        {
+          "word": "grab",
+          "start": 68.08,
+          "end": 68.28
+        },
+        {
+          "word": "onto.",
+          "start": 68.28,
+          "end": 68.58
+        },
+        {
+          "word": "You",
+          "start": 69.06,
+          "end": 69.16
+        },
+        {
+          "word": "may",
+          "start": 69.16,
+          "end": 69.28
+        },
+        {
+          "word": "never",
+          "start": 69.28,
+          "end": 69.52
+        },
+        {
+          "word": "see",
+          "start": 69.52,
+          "end": 69.7
+        },
+        {
+          "word": "this",
+          "start": 69.7,
+          "end": 69.84
+        }
+      ]
+    },
+    {
+      "start": 69.84,
+      "end": 73.54,
+      "text": "account on your feed again, so make sure you follow me so you see more videos like this.",
+      "words": [
+        {
+          "word": "account",
+          "start": 69.84,
+          "end": 70.08
+        },
+        {
+          "word": "on",
+          "start": 70.08,
+          "end": 70.24
+        },
+        {
+          "word": "your",
+          "start": 70.24,
+          "end": 70.36
+        },
+        {
+          "word": "feed",
+          "start": 70.36,
+          "end": 70.5
+        },
+        {
+          "word": "again,",
+          "start": 70.5,
+          "end": 70.78
+        },
+        {
+          "word": "so",
+          "start": 70.98,
+          "end": 71.12
+        },
+        {
+          "word": "make",
+          "start": 71.12,
+          "end": 71.26
+        },
+        {
+          "word": "sure",
+          "start": 71.26,
+          "end": 71.4
+        },
+        {
+          "word": "you",
+          "start": 71.4,
+          "end": 71.56
+        },
+        {
+          "word": "follow",
+          "start": 71.56,
+          "end": 71.76
+        },
+        {
+          "word": "me",
+          "start": 71.76,
+          "end": 72.0
+        },
+        {
+          "word": "so",
+          "start": 72.0,
+          "end": 72.2
+        },
+        {
+          "word": "you",
+          "start": 72.2,
+          "end": 72.32
+        },
+        {
+          "word": "see",
+          "start": 72.32,
+          "end": 72.46
+        },
+        {
+          "word": "more",
+          "start": 72.46,
+          "end": 72.7
+        },
+        {
+          "word": "videos",
+          "start": 72.7,
+          "end": 73.02
+        },
+        {
+          "word": "like",
+          "start": 73.02,
+          "end": 73.26
+        },
+        {
+          "word": "this.",
+          "start": 73.26,
+          "end": 73.54
+        }
+      ]
+    }
+  ]
+}

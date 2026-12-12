@@ -1,0 +1,14 @@
+{
+  "name": "handwriting-brain-vector",
+  "version": "1.0.0",
+  "description": "1080x1920 30fps 2.5D Layered Vector Motion Graphics Explainer Video rendered via Playwright + FFmpeg",
+  "type": "module",
+  "scripts": {
+    "captions": "python scripts/extract_captions.py",
+    "preview": "node render.js --preview",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}
