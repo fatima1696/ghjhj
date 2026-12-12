@@ -1,6 +1,11 @@
 // Deterministic 1080x1920 30fps Playwright Chromium + FFmpeg Renderer
 async function launchChromium() {
-  const launchArgs = ['--disable-gpu-vsync', '--font-render-hinting=none'];
+  const launchArgs = [
+    '--no-sandbox',
+    '--disable-setuid-sandbox',
+    '--disable-gpu-vsync',
+    '--font-render-hinting=none',
+  ];
   try {
     return await chromium.launch({ headless: true, args: launchArgs });
   } catch (err) {
